@@ -1,16 +1,75 @@
-## Hi there 👋
+# Ксения · AI-Assisted Developer
 
-<!--
-**kseniachusovskaya-glitch/kseniachusovskaya-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Собираю рабочие веб-сервисы, ИИ-агентов и мобильные приложения вместе с ИИ (Claude Code): от идеи и постановки задачи до опубликованного продукта.
 
-Here are some ideas to get you started:
+**AI engineering · агенты · vibe coding · Python · JavaScript · React Native**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+### RamanHub: анализ рамановских спектров
+
+<a href="https://ramanhub.ru"><img src="img/ramanhub.png" width="640" alt="RamanHub: график спектра и поиск по базе эталонов"></a>
+
+Веб-инструмент для лабораторий и материаловедов. Загружаете спектр, сервис убирает фон, находит пики и подбирает похожие вещества по базе.
+
+- 11 584 эталонных спектра из открытых баз RRUFF и Open Specy
+- расчёты для полупроводников, SiC, углеродных и 2D-материалов, полимеров и оксидов, со ссылками на научные статьи
+- пакетная обработка серий и оцифровка графиков
+- 273 автотеста
+
+`Python` `Streamlit` `SciPy` `pandas` `Plotly` · код в закрытом репозитории
+
+**[Открыть сайт](https://ramanhub.ru)**
+
+### ИИ-агент: от письма клиента до коммерческого предложения
+
+<a href="https://kseniachusovskaya-glitch.github.io/pump-agent-demo/"><img src="img/pump-agent.png" width="640" alt="ИИ-агент: заявка клиента, параметры и подбор насосной станции"></a>
+
+Агент читает заявку в свободной форме, извлекает параметры, замечает, чего не хватает, подбирает насосную станцию и готовит черновик КП в Word и PDF вместе с вопросами клиенту.
+
+- Модель только читает текст, а подбор и цены считает код по каталогу. Поэтому выдумать товар или цену она не может.
+- Слой LLM подключаемый: любой OpenAI-совместимый API, включая локальные модели.
+- *Прототип: компании, каталог и цены вымышлены. Онлайн-демо работает на правилах, без подключённой LLM.*
+
+`Python` `LLM API` `python-docx` `JavaScript`
+
+**[Открыть демо](https://kseniachusovskaya-glitch.github.io/pump-agent-demo/)** · [Код](https://github.com/kseniachusovskaya-glitch/pump-agent-demo)
+
+### 3D-примерка очков с подбором по лицу
+
+<a href="https://kseniachusovskaya-glitch.github.io/glasses-tryon-demo/"><img src="img/glasses-tryon.png" width="640" alt="Онлайн-примерка очков: камера, каталог оправ и подбор"></a>
+
+Нейросеть находит 478 точек лица через камеру или по фото, определяет форму лица и надевает оправу в 3D. Рядом подборка оправ с объяснением, почему они подходят.
+
+- Всё считается в браузере, фото не покидает устройство.
+- *Демо: бренд и цены вымышлены, подбор работает на правилах.*
+
+`JavaScript` `MediaPipe` `three.js` `WebAssembly`
+
+**[Открыть демо](https://kseniachusovskaya-glitch.github.io/glasses-tryon-demo/)** · [Код](https://github.com/kseniachusovskaya-glitch/glasses-tryon-demo)
+
+### Витрина магазина морепродуктов
+
+<a href="https://kseniachusovskaya-glitch.github.io/osminog-demo/"><img src="img/osminog.png" width="640" alt="Витрина магазина морепродуктов с каталогом"></a>
+
+Кликабельный прототип заказа с самовывозом: каталог с весовыми товарами, корзина, статус заказа, экран продавца и админка.
+
+- *Концепт для переговоров, не внедрённый проект. Данные демонстрационные, чат продавца имитируется, логотип принадлежит магазину.*
+
+`JavaScript` `HTML` `CSS`
+
+**[Открыть демо](https://kseniachusovskaya-glitch.github.io/osminog-demo/)** · [Код](https://github.com/kseniachusovskaya-glitch/osminog-demo)
+
+### Ещё
+
+- **Запись на мастер-классы с Telegram-ботом.** Сайт показывает свободные места, заявки приходят в бота, где организатор ведёт запись. При сбоях связи заявка отправляется повторно. `JavaScript` `Cloudflare Workers` `Telegram Bot API`
+- **Android-приложение: офлайн-дневник с графиками.** Данные хранятся только на телефоне, APK собирается автоматически через GitHub Actions. Личный проект, код закрыт. `React Native` `Expo` `GitHub Actions`
+
+## Как я работаю
+
+1. Разбираюсь в задаче и описываю её для ИИ-агента.
+2. Собираю прототип, который можно открыть и попробовать.
+3. Проверяю результат на примерах и правлю.
+4. Публикую и дорабатываю по обратной связи.
+
+Там, где ошибка дорого стоит, решение принимает проверяемый код, а не модель.
