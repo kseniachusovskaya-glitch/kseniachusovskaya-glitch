@@ -77,6 +77,19 @@ Telegram-бот помогает решить, стоит ли запускат�
 
 `JavaScript` `React Native` `Expo` `EAS Build`
 
+### Android-приложение: дневник давления и сахара
+
+<img src="img/diary-app.png" width="640" alt="Android-приложение: главный экран, дневник замеров и графики">
+
+Простой дневник с крупными кнопками и текстом: записал замер, увидел оценку и график.
+
+- графики за неделю, месяц, год и всё время, отдельно утро и вечер
+- работает без интернета, данные хранятся только на телефоне
+- APK собирается автоматически через GitHub Actions
+- *Личный проект, код закрыт. Имя и замеры на картинке вымышлены.*
+
+`JavaScript` `React Native` `Expo` `GitHub Actions`
+
 ### Сайт записи на мастер-классы с Telegram-ботом
 
 <a href="https://kseniachusovskaya-glitch.github.io/flower-mk/"><img src="img/flower-mk.png" width="640" alt="Сайт записи на новогодние мастер-классы: даты и свободные места"></a>
@@ -115,7 +128,3 @@ Telegram-бот помогает решить, стоит ли запускат�
 `JavaScript` `HTML` `CSS`
 
 **[Открыть демо](https://kseniachusovskaya-glitch.github.io/osminog-demo/)** · [Код](https://github.com/kseniachusovskaya-glitch/osminog-demo)
-
-### Ещё
-
-- **Android-приложение: офлайн-дневник с графиками.** Данные хранятся только на телефоне, APK собирается автоматически через GitHub Actions. Личный проект, код закрыт. `React Native` `Expo` `GitHub Actions`
