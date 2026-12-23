@@ -4,6 +4,8 @@
 
 **AI engineering · агенты · vibe coding · Python · JavaScript · React Native**
 
+**Связаться:** Telegram [@Xenon_131](https://t.me/Xenon_131)
+
 ## Проекты
 
 ### RamanHub: анализ рамановских спектров
